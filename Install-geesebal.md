@@ -1,4 +1,4 @@
-The official version of [geesebal](https://github.com/gee-hydro/geeSEBAL) currently doesn't provide a way to install the package (there is no `setup.py`). 
+The original version of [geesebal](https://github.com/gee-hydro/geeSEBAL) currently doesn't provide a way to install the package (there is no `setup.py`). 
 
 This [geesebal fork](https://github.com/lopezvoliver/geeSEBAL/tree/serveronly)  provides [significant performance improvements](https://github.com/gee-hydro/geeSEBAL/pull/1) and includes a simple `setup.py` file. 
 
